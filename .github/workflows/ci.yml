@@ -39,7 +39,7 @@ jobs:
     strategy:
       matrix:
         # node version support based on the engines property of package.json
-        version: [20, 22, 24]
+        version: [20, 22, 24, 26]
     steps:
       - name: Checkout Code
         uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
